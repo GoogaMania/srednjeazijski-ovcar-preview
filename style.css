@@ -1,0 +1,25 @@
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}
+body{font:18px/1.7 'Jost',system-ui,sans-serif;font-weight:300;background:#0e1320;color:#d9d6cf;overflow-wrap:break-word}
+h1,h2,h3{font-family:'Playfair Display',Georgia,serif;line-height:1.12;color:#f6efe2}
+h1{font-size:clamp(2.6rem,7.5vw,5.6rem);max-width:14ch}em{color:#e3b261}h2{font-size:clamp(2rem,4vw,3rem);margin-bottom:1rem}h3{font-size:1.35rem;margin:1.6rem 0 .5rem}
+a{color:#e3b261}p{margin-bottom:1rem;max-width:68ch}ul,ol{padding-left:1.2em;max-width:68ch}.w{max-width:1120px;margin:auto;padding:0 22px}
+header{position:sticky;top:0;z-index:9;background:#0e1320ee;border-bottom:1px solid #e3b26133}header .w{display:flex;flex-wrap:wrap;justify-content:space-between;gap:8px;padding-top:14px;padding-bottom:14px}
+.logo{font:700 1.3rem 'Playfair Display',serif;color:#f6efe2;text-decoration:none}nav{display:flex;flex-wrap:wrap;gap:22px}nav a{color:#d9d6cf;text-decoration:none}nav a:hover,nav [aria-current]{color:#e3b261}
+.hero{position:relative;overflow:hidden;min-height:78vh;display:flex;flex-direction:column;justify-content:flex-end;background:linear-gradient(0deg,#0e1320 4%,#0e132055 60%),url(slike/hero.jpg) center/cover,radial-gradient(circle at 75% 20%,#56698f,#1a2338 45%,#0e1320)}
+.hero .w{position:relative;width:100%;padding-top:80px}.hero p{font-size:1.25rem;margin:18px 0 28px}.hero svg{display:block;width:100%;height:120px}
+.hero:after{content:"";position:absolute;inset:0;pointer-events:none;background:radial-gradient(2px 2px at 20% 30%,#fff9,#0000),radial-gradient(3px 3px at 70% 60%,#fff7,#0000),radial-gradient(1px 1px at 45% 80%,#fff,#0000),radial-gradient(2px 2px at 88% 15%,#fff8,#0000);background-size:260px 260px;animation:snow 14s linear infinite}
+@keyframes snow{to{background-position:0 520px}}@media(prefers-reduced-motion:reduce){.hero:after{animation:none}html{scroll-behavior:auto}}
+.b{display:inline-block;background:#a3432f;color:#fff;padding:13px 28px;border-radius:40px;border:1px solid #c9654e;text-decoration:none;font:500 1rem 'Jost',sans-serif;cursor:pointer;margin:0 12px 12px 0}.b2{background:#0005;border-color:#e3b26188}
+section{padding:84px 0}.alt{background:linear-gradient(#151c2e,#111728)}.c{text-align:center}.c p,.c h2{margin-left:auto;margin-right:auto}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr));gap:40px 64px;align-items:start}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:20px;margin-top:32px;text-align:left}.card{border:1px solid #e3b26133;border-radius:14px;padding:26px;background:#ffffff06}.card b{display:block;font:700 2.6rem 'Playfair Display',serif;color:#e3b261}.card h3{margin-top:4px}
+.ph{min-height:360px;border-radius:12px;outline:1px solid #e3b26166;outline-offset:12px;background:center/cover}
+.g{display:grid;grid-template-columns:repeat(4,1fr);grid-auto-rows:210px;gap:14px;margin-top:32px}.g div{border-radius:12px;background:center/cover}.g div:first-child{grid-area:span 2/span 2}.g div:nth-child(4){grid-column:span 2}@media(max-width:700px){.g{grid-template-columns:repeat(2,1fr);grid-auto-rows:140px}}
+table{border-collapse:collapse;width:100%}th,td{text-align:left;vertical-align:top;padding:12px 12px 12px 0;border-bottom:1px solid #e3b26133}th{color:#e3b261;font-weight:500}
+.scale{display:flex;align-items:flex-end;justify-content:center;gap:28px;border-bottom:3px solid #e3b261}.bar{width:130px;padding:14px;border-radius:10px 10px 0 0;background:linear-gradient(#e3b261,#8c6a35);color:#141008;font:700 1.8rem 'Playfair Display',serif}
+.map{width:100%;height:auto;margin-top:20px}.map text{fill:#f6efe2;font:18px Jost,sans-serif}
+details{border-bottom:1px solid #e3b26133;padding:18px 0}summary{cursor:pointer;font-weight:500;color:#f6efe2}
+input,textarea{display:block;width:100%;padding:13px;margin:4px 0 14px;font:inherit;background:#ffffff0a;color:#fff;border:1px solid #e3b26155;border-radius:8px}
+footer{background:#090d17;padding:56px 0 100px;border-top:1px solid #e3b26133}
+.wa{position:fixed;right:14px;bottom:14px;display:flex;gap:8px;z-index:9}.wa a{background:#1c7445;color:#fff;padding:10px 18px;border-radius:30px;text-decoration:none}.wa a+a{background:#63459f}
+:focus-visible{outline:3px solid #e3b261;outline-offset:2px}
